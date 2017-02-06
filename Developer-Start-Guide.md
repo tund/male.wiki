@@ -1,10 +1,20 @@
 # 1. Version control
+- Show current **local** branch: `git branch`
+- Show all branches including local and remote: `git branch -a`
+- Create a branch to develop: `git checkout -b <your_name>_<branch_name>`, e.g., `git checkout -b tund_rbm`: create branch *rbm* for developer *tund*
+- Show the current status (current branch, changed files, added files, unstaged files...): `git status`
+- Show the commit history: `git log`
+- Add alls for commiting: `git add *`
+- Commit: `git commit -m "commit message here"`
+- Push a commit: `git push origin <branch_name>`
+- Switch to a branch: `git checkout <branch_name>`
+
 1.1. Get changes from `master` branch into `abc` branch
 ```python
 git checkout abc
 git rebase master
 ```
-1.2. Checkout (detach HEAD) to a commit
+1.2. Switch (detach HEAD) to a commit
 ```
 git checkout <commit_hash_code>
 ```
@@ -24,6 +34,10 @@ git rebase -i HEAD~10
 ```
 "git branch -d <branch_name>" or "git branch -D <branch_name>"
 git push origin --delete <branch_name>
+```
+1.7. Show *beautiful* logs
+```
+git log --graph --decorate --all –oneline
 ```
 ***
 
