@@ -1,4 +1,22 @@
 # 1. Version control
+### IMPORTANT
+In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
+
+a. Switch to *local* `master` branch: `git checkout master`
+
+b. Pull updates from  *remote* `master` to your *local* `master`: `git pull`
+
+c. Switch back to *local* `abc` branch: `git checkout abc`
+
+d. Update changes from *local* `master` to *local* `abc` branch: `git rebase master`
+
+If you have some work that has not committed in the `abc` branch, you should:
+- Before step (a) above, in `abc` branch, stash all changes: `git stash`
+- After step (d) above, in `abc` branch, recover changes that you are developing in `abc` branch: `git stash pop`
+
+***
+
+**Some git tips**
 - Show current **local** branch: `git branch`
 - Show all branches including local and remote: `git branch -a`
 - Create a branch to develop: `git checkout -b <your_name>_<branch_name>`, e.g., `git checkout -b tund_rbm`: create branch *rbm* for developer *tund*
