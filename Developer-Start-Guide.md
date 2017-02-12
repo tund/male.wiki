@@ -57,6 +57,12 @@ git push origin --delete <branch_name>
 ```
 git log --graph --decorate --all –oneline
 ```
+1.8. Create and apply patch
+```
+git diff <branch_name1> <branch_name2> -- <../path/to/file> > output.patch
+git checkout <branch_name2>
+git apply output.patch
+```
 ***
 
 # 2. Callbacks
