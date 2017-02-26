@@ -63,6 +63,11 @@ git diff <branch_name1> <branch_name2> -- <../path/to/file> > output.patch
 git checkout <branch_name2>
 git apply output.patch
 ```
+1.8 List all tags and checkout a tag
+```
+git tag
+git checkout tags/<tag_name>
+```
 ***
 
 # 2. Callbacks
