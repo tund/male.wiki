@@ -68,6 +68,10 @@ git apply output.patch
 git tag
 git checkout tags/<tag_name>
 ```
+1.9 Synchronize branch list
+```
+git fetch -p
+```
 ***
 
 # 2. Callbacks
