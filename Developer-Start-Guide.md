@@ -1,4 +1,6 @@
-# 1. Version control
+# Package Design
+* Models are designed to adapt the architecture of [scikit-learn](http://scikit-learn.org/). They follow the developer guideline: [http://scikit-learn.org/stable/developers/contributing.html](http://scikit-learn.org/stable/developers/contributing.html)
+# 2. Version control
 ### IMPORTANT
 In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
 
@@ -74,5 +76,5 @@ git fetch -p
 ```
 ***
 
-# 2. Callbacks
-2.1. Everything stored in `batch_logs` will be accumulated in `epoch_logs` at `on_epoch_end()` function of `BaseLogger` callback.
+# Callbacks
+* Everything stored in `batch_logs` will be accumulated in `epoch_logs` at `on_epoch_end()` function of `BaseLogger` callback.
