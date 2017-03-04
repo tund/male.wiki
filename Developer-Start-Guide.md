@@ -79,3 +79,6 @@ git fetch -p
 
 # Callbacks
 * Everything stored in `batch_logs` will be accumulated in `epoch_logs` at `on_epoch_end()` function of `BaseLogger` callback.
+
+# TensorFlow Models
+* Every Variable, Operators should be created in _build_model() function.
