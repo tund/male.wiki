@@ -1,6 +1,7 @@
 # Package Design
 * Models are designed to adapt the architecture of [scikit-learn](http://scikit-learn.org/). They follow the developer guideline: [http://scikit-learn.org/stable/developers/contributing.html](http://scikit-learn.org/stable/developers/contributing.html)
-# 2. Version control
+
+# Version control
 ### IMPORTANT
 In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
 
