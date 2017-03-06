@@ -17,6 +17,8 @@ If you have some work that has not committed in the `abc` branch, you should:
 - Before step (a) above, in `abc` branch, stash all changes: `git stash`
 - After step (d) above, in `abc` branch, recover changes that you are developing in `abc` branch: `git stash pop`
 
+e. Update the *remote* `abc` branch: `git push -f origin abc` (-f: force update)
+
 ***
 
 **Some git tips**
