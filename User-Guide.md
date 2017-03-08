@@ -1,9 +1,11 @@
 This merely lists out all models we are having at the moment. Of course, we should have a better documentation.
 
-* Generalized Linear Models
-* Restricted Boltzmann Machines
+* Generalized Linear Models w/o TensorFlow
+* Bernoulli-Bernoulli (Binary-Binary) Restricted Boltzmann Machines w/o TensorFlow
 * Kernel Stochastic Gradient Descent
 * Fourier Online Gradient Descent
 * Reparameterized Random Features
 * Kernel Mixture Models
-* 
+* Variational AutoEncoder in Keras
+* Generative Adversarial Nets (1D, 2D and Generic)
+* Distributions: Uniform, Gaussian, Mixture
