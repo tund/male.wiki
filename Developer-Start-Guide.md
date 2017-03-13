@@ -3,7 +3,9 @@
 
 # Version control
 ### IMPORTANT
-In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
+* Configure git to use your username: `git config --global user.email <your_email>`
+
+* In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
 
 a. Switch to *local* `master` branch: `git checkout master`
 
