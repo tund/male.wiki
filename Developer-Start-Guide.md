@@ -91,5 +91,5 @@ git fetch -p
 * input data: x
 * input labels: y
 * training set: x_train, y_train
-* validation set: x_val, y_val
+* validation set: x_valid, y_valid
 * testing set: x_test, y_test
