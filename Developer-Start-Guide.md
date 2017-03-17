@@ -93,3 +93,4 @@ git fetch -p
 * training set: x_train, y_train
 * validation set: x_valid, y_valid
 * testing set: x_test, y_test
+* number of classes: n_classes, n_hiddens
