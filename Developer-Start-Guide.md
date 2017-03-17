@@ -86,3 +86,10 @@ git fetch -p
 
 # TensorFlow Models
 * Every **_Variable_**, **_Operator_** should be created in `_build_model()` function. If not, it will significantly slow down the program.
+
+# Naming variables
+* input data: x
+* input labels: y
+* training set: x_train, y_train
+* validation set: x_val, y_val
+* testing set: x_test, y_test
