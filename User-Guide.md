@@ -10,6 +10,6 @@ This merely lists out all models we are having at the moment. Of course, we shou
 * Generative Adversarial Nets (1D, 2D and Generic)
 * Distributions: Uniform, Gaussian, Mixture
 
-# Tuning parameters
+# Tuning hyperparameters
 
 * Turn on catching exceptions while searching for optimal hyperparameters by passing `catch_exception=True` argument to `Model()`.
