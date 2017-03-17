@@ -12,4 +12,4 @@ This merely lists out all models we are having at the moment. Of course, we shou
 
 # Tuning parameters
 
-* Turn on catching exceptions while searching for optimal hyperparameters by passing `catch_exception=True` argument to Model().
+* Turn on catching exceptions while searching for optimal hyperparameters by passing `catch_exception=True` argument to `Model()`.
