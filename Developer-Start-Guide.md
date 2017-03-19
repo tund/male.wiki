@@ -89,8 +89,8 @@ git fetch -p
 
 # Naming variables
 * input data: _x_
-* input labels: y
-* training set: x_train, y_train
+* input labels: _y_
+* training set: _x_train_, _y_train_
 * validation set: x_valid, y_valid
 * testing set: x_test, y_test
 * number of classes: n_classes, n_hiddens
