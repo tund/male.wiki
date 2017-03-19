@@ -88,7 +88,7 @@ git fetch -p
 * Every **_Variable_**, **_Operator_** should be created in `_build_model()` function. If not, it will significantly slow down the program.
 
 # Naming variables
-* input data: x
+* input data: _x_
 * input labels: y
 * training set: x_train, y_train
 * validation set: x_valid, y_valid
