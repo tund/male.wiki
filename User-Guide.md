@@ -13,3 +13,7 @@ This merely lists out all models we are having at the moment. Of course, we shou
 # Tuning hyperparameters
 
 * Turn on catching exceptions while searching for optimal hyperparameters by passing `catch_exception=True` argument to `Model()`.
+
+# Tricks
+
+* rsync: `rsync -auv --exclude .idea --exclude .git male_srbm/* tund@gandalf-1.it.deakin.edu.au:/home/tund/project/models/sRBM/male_srbm`
