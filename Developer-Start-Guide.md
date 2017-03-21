@@ -96,3 +96,6 @@ git fetch -p
 * number of classes: _num_classes_
 * number of latent variables: _num_latent_
 * number of hidden variables: _num_hidden_
+
+# Testing
+* upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
