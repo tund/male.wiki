@@ -1,5 +1,6 @@
 # Package Design
 * Models are designed to adapt the architecture of [scikit-learn](http://scikit-learn.org/). They follow the developer guideline of scikit-learn, refer to [http://scikit-learn.org/stable/developers/contributing.html](http://scikit-learn.org/stable/developers/contributing.html)
+* Testing: 
 
 # Version control
 ### IMPORTANT
