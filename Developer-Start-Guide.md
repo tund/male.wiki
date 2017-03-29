@@ -82,8 +82,8 @@ git fetch -p
 ```
 1.10 Configs
 ```
-git config --global core.fileMode false
-git config --global core.autocrlf true
+git config --global core.fileMode false  # ignore file mode
+git config --global core.autocrlf true  # autoset line ending
 ```
 ***
 
