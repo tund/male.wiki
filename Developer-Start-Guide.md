@@ -80,6 +80,11 @@ git checkout tags/<tag_name>
 ```
 git fetch -p
 ```
+1.10 Configs
+```
+git config --global core.fileMode false
+git config --global core.autocrlf true
+```
 ***
 
 # Callbacks
