@@ -103,5 +103,8 @@ git config --global core.autocrlf true  # autoset line ending
 * number of latent variables: _num_latent_
 * number of hidden variables: _num_hidden_
 
+# Python 2 and Python 3
+[http://python-future.org/compatible_idioms.html](http://python-future.org/compatible_idioms.html)
+
 # Testing
 * upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
