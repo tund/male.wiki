@@ -108,3 +108,7 @@ git config --global core.autocrlf true  # autoset line ending
 
 # Testing
 * upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
+
+# Docker
+* View images: `docker images`
+* Pull images: `docker pull <image_name>`
