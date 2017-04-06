@@ -112,3 +112,6 @@ git config --global core.autocrlf true  # autoset line ending
 # Docker
 * View images: `docker images`
 * Pull images: `docker pull <image_name>`
+
+# Python
+* `@classmethod`: These methods can be called both on an instance OR on the class (in both cases, the class object will be passed as the first argument) (ref: [http://stackoverflow.com/questions/10586787/when-should-i-use-classmethod-and-when-def-methodself](http://stackoverflow.com/questions/10586787/when-should-i-use-classmethod-and-when-def-methodself))
