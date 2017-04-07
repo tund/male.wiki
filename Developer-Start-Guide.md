@@ -108,6 +108,7 @@ git config --global core.autocrlf true  # autoset line ending
 
 # Testing
 * upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
+* naming convention of demo data: `mnist_train.libsvm`, `mnist_test.libsvm` => MNIST training and testing data in LIBSVM format
 
 # Docker
 * View images: `docker images`
