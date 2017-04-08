@@ -87,6 +87,9 @@ git config --global core.autocrlf true  # autoset line ending
 ```
 ***
 
+# Models
+* `fit()` function must return the model itself (`self`), to accommodate the `Pipeline` architecture in `scikit-learn`.
+
 # Callbacks
 * Everything stored in `batch_logs` will be accumulated in `epoch_logs` at `on_epoch_end()` function of `BaseLogger` callback.
 
