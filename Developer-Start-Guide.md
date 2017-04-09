@@ -110,6 +110,7 @@ git config --global core.autocrlf true  # autoset line ending
 [http://python-future.org/compatible_idioms.html](http://python-future.org/compatible_idioms.html)
 
 # Testing
+* Unit testing: Most pull requests require unit tests. We use pytest: run `pytest tests/` in command line. To run specific unit tests, call pytest individually, e.g., `pytest tests/test_callbacks.py`. Submit the pull request whenever you’re ready. You can also submit an incomplete pull request to get intermediate feedback.
 * upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
 * naming convention of demo data: `mnist_train.libsvm`, `mnist_test.libsvm` => MNIST training and testing data in LIBSVM format
 
