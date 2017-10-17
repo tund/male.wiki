@@ -10,7 +10,9 @@ This merely lists out all models we are having at the moment. Of course, we shou
 * Generative Adversarial Nets (1D, 2D and Generic)
 * Distributions: Uniform, Gaussian, Mixture
 
-# Add `male` to `$PYTHONPATH`:
+# Add *male* to `$PYTHONPATH`:
+* Windows: `set PYTHONPATH=%PYTHONPATH%;C:\Users\tund\opt\male` where `C:\Users\tund\opt\male` is the path to the *male* directory for example.
+* Linux: `export PYTHONPATH="$PYTHONPATH;C:\Users\tund\opt\male"`.
 
 # Tuning hyperparameters
 
