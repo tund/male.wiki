@@ -106,6 +106,47 @@ git config --global core.autocrlf true  # autoset line ending
 * number of latent variables: _num_latent_
 * number of hidden variables: _num_hidden_
 
+# How to add a new tiny data for demo
+1. Convert to `numpy` array if the data is in different format.
+2. Subsample a tiny set from your dataset:
+Considering two following cases:
+  * If your data `(X, y)` is not split into 2 parts: training set and testing set. Use [StratifiedShuffleSplit](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html) to take 600 samples for training 
+ and 100 for testing with preservation of the percentage of samples of each class.
+```
+from sklearn.model_selection import StratifiedShuffleSplit
+train_idx, test_idx = next(StratifiedShuffleSplit(n_splits=1, train_size=600, test_size=100, random_state=6789).split(X, y))
+X_train, y_train = X[train_idx], y[train_idx]
+X_test, y_test = X[test_idx], y[test_idx]
+```
+
+  * If your data `(X, y)` is already split into 2 parts: `(X_train, y_train)` and `(X_test, y_test)`. You can use `subsample() ` function below to get a subset of each part.
+_n_samples_:  number of samples that you want
+_random_state_: by default, the value is set to 6789 (`male\build\lib\male\configs\common.py:random_seed()`)
+
+```
+from sklearn.model_selection import StratifiedShuffleSplit
+def subsample(X, y, n_samples, random_state=6789):
+    sss = StratifiedShuffleSplit(n_splits=1, test_size=n_samples, random_state=random_state)
+    for _, test_index in sss.split(X_test, y_test):
+        X_sub, y_sub = X[test_index], y[test_index]
+    return X_sub, y_sub
+
+# For example:
+X_train, y_train = subsample(X_train, y_train, 600)
+X_test, y_test = subsample(X_test, y_test, 100)
+```
+
+3. Save as LIBSVM format to 2 files: `<dataset_name>_train.libsvm` and `<dataset_name>_test.libsvm`.
+```
+from sklearn.datasets import dump_svmlight_file
+dump_svmlight_file(X_train, y_train, "data/<dataset_name>_train.libsvm")
+dump_svmlight_file(X_test, y_test, "data/<dataset_name>_test.libsvm")
+```
+
+4. Upload them to the server by using `male\build\lib\male\utils\data_utils.py:scp_file()`. See your files [here](http://prada-research.net/demo/datasets/).
+5. Write a function in `demo.py` to load them, following `male\build\lib\male\datasets\demo.py:load_mnist()`
+6. Create a test by adding a function similar to `male\tests\male\models\test_datasets.py:test_<dataset_name>()`
+
 # Python 2 and Python 3
 [http://python-future.org/compatible_idioms.html](http://python-future.org/compatible_idioms.html)
 
