@@ -71,6 +71,8 @@ git diff <branch_name2> <branch_name1> -- <../path/to/file> > output.patch
 git checkout <branch_name2>
 git apply output.patch
 ```
+If this fails to create new files or directories, try using *pycharm* or using *git.exe* in Windows.
+
 1.8 List all tags and checkout a tag
 ```
 git tag
@@ -84,6 +86,15 @@ git fetch -p
 ```
 git config --global core.fileMode false  # ignore file mode
 git config --global core.autocrlf true  # autoset line ending
+```
+
+### Create a new repository (for Admins)
+```
+go to organization page to create a repository
+git clone <https://..../repo>
+git remote add base <https://..../base..>
+git fetch base master
+git merge base/master
 ```
 ***
 
@@ -154,6 +165,7 @@ dump_svmlight_file(X_test, y_test, "data/<dataset_name>_test.libsvm")
 * Unit testing: Most pull requests require unit tests. We use pytest: run `pytest tests/` in command line. To run specific unit tests, call pytest individually, e.g., `pytest tests/test_callbacks.py`. Submit the pull request whenever you’re ready. You can also submit an incomplete pull request to get intermediate feedback.
 * upload demo datasets to the server: `python male/male/utils/data_utils.py <path_to_file>`
 * naming convention of demo data: `mnist_train.libsvm`, `mnist_test.libsvm` => MNIST training and testing data in LIBSVM format
+* Good tutorial is : https://albumentations.readthedocs.io/en/latest/writing_tests.html
 
 # Docker
 * View images: `docker images`
