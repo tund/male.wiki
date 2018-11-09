@@ -1,4 +1,5 @@
 # How to build your own model
+_Written by Mahmoud Hossam_
 
 ## 1- Create a development branch for your new model
 You **must not** develop on the main branch (the `master` branch) which *must* be always kept stable and used by everyone. You should develop, commit and push into your own branch, then after you reach a stage where you think that it is ready to be merged to the master, you can request the team to discuss your changes and approve (this is done by a pull request, which is the last step that we will discuss at the end).
