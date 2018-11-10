@@ -4,7 +4,9 @@
 
 # Version control
 ### IMPORTANT
-* Configure git to use your username: `git config --global user.email <your_email>`
+* Globally configure git to use your username: `git config --global user.email <your_email>`
+
+* Locally configure git to use your username: `git config user.email <your_email>`
 
 * In your **earliest convenience**, you should pull all updates from **remote `master`** branch into your **local developing** (`abc`) branch.
 
@@ -173,3 +175,12 @@ dump_svmlight_file(X_test, y_test, "data/<dataset_name>_test.libsvm")
 
 # Python
 * `@classmethod`: These methods can be called both on an instance OR on the class (in both cases, the class object will be passed as the first argument) (ref: [http://stackoverflow.com/questions/10586787/when-should-i-use-classmethod-and-when-def-methodself](http://stackoverflow.com/questions/10586787/when-should-i-use-classmethod-and-when-def-methodself))
+
+# Quick fix
+```
+git checkout -b quickfix
+git add *
+git commit -m "Fix ..."
+git push
+Go to Github and create pull request
+```
